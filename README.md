@@ -6,189 +6,189 @@
 
   [![Flutter](https://img.shields.io/badge/Flutter-3.38-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
   [![State Management](https://img.shields.io/badge/Riverpod-2.x-3C4858?logo=flutter)](https://riverpod.dev)
-  [![Design](https://img.shields.io/badge/Design-Neo--Banking%20Light-2563EB)](#-desain-antarmuka)
+  [![Design](https://img.shields.io/badge/Design-Neo--Banking%20Light-2563EB)](#-user-interface-design-modern-neo-banking-ux)
   [![License](https://img.shields.io/badge/License-Private-slate.svg)](#)
 
   [![GitGotchi](https://gitgochi.lumelo.my.id/api/badge/zee7x/pocket-flow.svg)](https://gitgochi.lumelo.my.id/pet/zee7x/pocket-flow)
 
-  **PocketFlow** adalah aplikasi manajemen finansial personal modern yang dirancang dengan metodologi **Salary-First Zero-Based Budgeting**. Aplikasi ini membantu Anda mengalokasikan setiap rupiah gaji secara terencana sejak hari pertama gajian masuk, mencegah kebiasaan boncos dengan metrik **Safe Spending Hari Ini**, serta memonitor target tabungan dan cicilan dalam satu ekosistem antarmuka neo-banking yang elegan.
+  **PocketFlow** is a modern personal finance app built around the **Salary-First Zero-Based Budgeting** method. It helps you plan where every rupiah of your salary goes from the day it lands, keeps overspending in check with the **Today's Safe Spending** metric, and tracks your savings goals and installments in one clean neo-banking interface.
 </div>
 
 ---
 
-## 🌟 Mengapa PocketFlow?
+## 🌟 Why PocketFlow?
 
-Sebagian besar aplikasi pencatat keuangan konvensional hanya bersifat *reaktif* (mencatat uang yang sudah terlanjur keluar). 
+Most conventional expense trackers are *reactive*: they only record money that has already been spent.
 
-**PocketFlow hadir dengan pendekatan proaktif:**
-1. **Alokasikan Gaji di Awal**: Begitu gaji masuk, sistem langsung membagi penghasilan ke pos wajib, tabungan, dan kebutuhan harian sesuai aturan alokasi otomatis yang Anda tentukan.
-2. **Kendalikan Pengeluaran Harian**: Metrik cerdas **Safe Spending Hari Ini** membagi sisa budget belanja dengan sisa hari bulan berjalan, memberi Anda batas aman jajan harian yang realistis.
-3. **Setiap Rupiah Punya Peran**: Mengusung konsep *Zero-Based Budgeting*, semua penghasilan teralokasi hingga Rp0 tanpa sisa liar yang tidak terencana.
-
----
-
-## ✨ Fitur-Fitur Utama
-
-### 1. 💳 Dashboard Finansial & Safe Spending Tracker
-- **Royal Blue Hero Card**: Tampilan ringkasan saldo aman hari ini dengan fitur intip/sembunyikan saldo (*privacy mode*).
-- **Safe Spending Hari Ini**: Menghitung otomatis berapa nominal yang aman Anda belanjakan hari ini agar budget bertahan hingga akhir bulan.
-- **Aksi Cepat 1-Ketuk**: Tombol sirkular cepat untuk *Catat Keluar, Catat Masuk, Alokasi Gaji,* dan *Laporan Keuangan*.
-- **Ringkasan Budget Kategori**: Bar progres visual yang memberi peringatan dini sebelum pos pengeluaran Anda *Over Budget*.
-
-### 2. 🏦 Alokasi Gaji Otomatis (Zero-Based Engine)
-- **Simulasi Alokasi Instan**: Masukkan nominal gaji bersih (*Take Home Pay*), dan sistem akan menghitung alokasi nominal tetap (*Fixed*) maupun persentase (*Percentage*) sesuai prioritas.
-- **Deteksi Defisit & Peringatan Dini**: Memberikan notifikasi jika penghasilan tidak mencukupi untuk memenuhi pos-pos alokasi wajib.
-- **Riwayat Penggajian**: Arsip lengkap alokasi gaji bulanan untuk perbandingan antar periode.
-
-### 3. 🧾 Pencatatan Transaksi & Validasi Finansial Pintar
-- **Filter Fleksibel**: Telusuri transaksi berdasarkan kategori *Semua, Pengeluaran,* atau *Pemasukan*.
-- **Validasi Protektif Pemasukan**: Memberikan panduan ramah jika Anda mencatat pengeluaran di periode yang belum memiliki catatan pemasukan.
-- **Metode Pembayaran**: Dukungan metode pembayaran tunai, transfer bank, QRIS, e-wallet, dan kartu debit.
-
-### 4. 🎯 Target Tabungan & Dana Darurat
-- **Visual Progress Tracker**: Kartu target bergaya modern dengan progress bar ketercapaian dan estimasi sisa dana.
-- **Dana Darurat Multi-Bulan**: Pos terdedikasi untuk mengamankan 3 hingga 6 bulan biaya hidup.
-- **Setor & Tarik Interaktif**: Catat mutasi tabungan secara langsung dan pantau persentase keberhasilan impian finansial Anda.
-
-### 5. 💸 Manajemen Utang & Cicilan
-- **Pelacak Sisa Pinjaman**: Pantau progress pembayaran cicilan, kartu kredit, dan *Paylater*.
-- **Pencatatan Cicilan**: Form pelunasan cicilan berkala untuk memastikan keuangan tetap terkendali dan bebas denda keterlambatan.
-
-### 6. 📊 Laporan Keuangan & Visual Donut Analytics
-- **Donut Ring Chart**: Diagram cincin visual interaktif untuk rincian pengeluaran tiap kategori.
-- **Arus Kas Bersih (Net Cash Flow)**: Menampilkan selisih pemasukan terhadap pengeluaran aktual.
-- **Savings Rate**: Persentase rasio tabungan terhadap total pendapatan bulanan.
-
-### 7. 🏷️ Manajemen Kategori & Template Aturan Alokasi
-- **Template Bawaan Siap Pakai**: Pilihan struktur kategori untuk *Karyawan / Basic Employee, Mahasiswa / Student, Freelancer,* dan *Keluarga / Family*.
-- **Aturan Alokasi Kustom**: Buat aturan alokasi tetap maupun persentase dari sisa penghasilan sesuai gaya hidup Anda.
+**PocketFlow takes a proactive approach:**
+1. **Allocate your salary up front**: As soon as your salary arrives, PocketFlow splits it into fixed obligations, savings, and daily needs based on the allocation rules you set.
+2. **Control daily spending**: The **Today's Safe Spending** metric divides your remaining spending budget by the days left in the month, giving you a realistic daily limit.
+3. **Every rupiah has a job**: Following *Zero-Based Budgeting*, all income is allocated down to Rp0, with no unplanned leftovers.
 
 ---
 
-## 🧪 Coba PocketFlow (tanpa install apa pun)
+## ✨ Key Features
 
-Build terbaru dibuat otomatis oleh GitHub Actions setiap ada perubahan di branch `main`.
+### 1. 💳 Financial Dashboard & Safe Spending Tracker
+- **Royal Blue Hero Card**: Shows today's safe balance, with a show/hide toggle (*privacy mode*).
+- **Today's Safe Spending**: Automatically calculates how much you can safely spend today so your budget lasts until the end of the month.
+- **1-Tap Quick Actions**: Circular shortcut buttons for *Add Expense, Add Income, Salary Allocation,* and *Financial Report*.
+- **Category Budget Summary**: Visual progress bars that warn you before a category goes *Over Budget*.
 
-### Uji di browser (laptop / HP)
-1. Buka **https://zee7x.github.io/Pocket-Flow/** di Chrome, Edge, atau Safari.
-2. Daftar akun baru lewat **Daftar sekarang**, atau masuk dengan akun yang sudah ada.
-3. Yang bisa dicoba: Bicara (izinkan mikrofon), Catat pintar, Scan struk (pilih foto), Import file Money Lover/Money Manager, dompet, tagihan, patungan, dan laporan.
+### 2. 🏦 Automatic Salary Allocation (Zero-Based Engine)
+- **Instant Allocation Preview**: Enter your net salary (*Take Home Pay*) and the app calculates *Fixed* and *Percentage* allocations by priority.
+- **Deficit Detection & Early Warnings**: Notifies you when your income can't cover your mandatory allocations.
+- **Payroll History**: A full archive of monthly salary allocations so you can compare periods.
 
-Deteksi notifikasi GoPay/OVO/bank dan widget layar utama hanya ada di aplikasi Android.
+### 3. 🧾 Transaction Tracking & Smart Validation
+- **Flexible Filters**: Browse transactions by *All, Expenses,* or *Income*.
+- **Income Safeguard**: Shows a friendly hint if you record an expense in a period that has no income yet.
+- **Payment Methods**: Supports cash, bank transfer, QRIS, e-wallets, and debit cards.
 
-### Pasang di HP Android
-1. Dari HP, buka **https://zee7x.github.io/Pocket-Flow/download/** lalu ketuk **Unduh APK**.
-   Link langsung: [pocketflow-arm64.apk](https://zee7x.github.io/Pocket-Flow/download/pocketflow-arm64.apk) (HP Android 2018 ke atas) atau [pocketflow-armv7.apk](https://zee7x.github.io/Pocket-Flow/download/pocketflow-armv7.apk) (HP lama).
-2. Izinkan **Install aplikasi tidak dikenal** untuk browser bila diminta. Peringatan Play Protect wajar karena APK ini belum dari Play Store.
-3. Buka PocketFlow, masuk, lalu aktifkan **Lainnya → Deteksi dari notifikasi** untuk mencoba pencatatan otomatis.
-4. Untuk memperbarui, unduh ulang APK dari link yang sama dan pasang di atas versi lama (data tetap aman di akun).
+### 4. 🎯 Savings Goals & Emergency Fund
+- **Visual Progress Tracker**: Modern goal cards with a progress bar and the remaining amount.
+- **Multi-Month Emergency Fund**: A dedicated fund to cover 3 to 6 months of living expenses.
+- **Deposit & Withdraw**: Record savings movements directly and track how close you are to each goal.
+
+### 5. 💸 Debt & Installment Management
+- **Remaining Loan Tracker**: Track repayment progress for installments, credit cards, and *Paylater*.
+- **Installment Payments**: Record recurring payments to stay on schedule and avoid late fees.
+
+### 6. 📊 Financial Reports & Donut Analytics
+- **Donut Ring Chart**: An interactive ring chart that breaks down spending by category.
+- **Net Cash Flow**: The difference between actual income and expenses.
+- **Savings Rate**: Savings as a percentage of total monthly income.
+
+### 7. 🏷️ Category Management & Allocation Rule Templates
+- **Ready-to-Use Templates**: Category structures for *Basic Employee, Student, Freelancer,* and *Family*.
+- **Custom Allocation Rules**: Create fixed or percentage-of-remaining-income rules that fit your lifestyle.
+
+---
+
+## 🧪 Try PocketFlow (no installation needed)
+
+GitHub Actions builds the latest version automatically on every change to the `main` branch.
+
+### Test in the browser (laptop / phone)
+1. Open **https://zee7x.github.io/Pocket-Flow/** in Chrome, Edge, or Safari.
+2. Create an account via **Daftar sekarang** (Sign up now), or sign in with an existing account.
+3. Things to try: voice input (allow microphone access), smart entry, receipt scanning (pick a photo), Money Lover/Money Manager file import, wallets, bills, split bills, and reports.
+
+GoPay/OVO/bank notification detection and the home screen widget are only available in the Android app.
+
+### Install on Android
+1. On your phone, open **https://zee7x.github.io/Pocket-Flow/download/** and tap **Unduh APK** (Download APK).
+   Direct links: [pocketflow-arm64.apk](https://zee7x.github.io/Pocket-Flow/download/pocketflow-arm64.apk) (Android phones from 2018 onward) or [pocketflow-armv7.apk](https://zee7x.github.io/Pocket-Flow/download/pocketflow-armv7.apk) (older phones).
+2. Allow **Install unknown apps** for your browser when prompted. A Play Protect warning is expected because this APK is not from the Play Store.
+3. Open PocketFlow, sign in, then enable **Lainnya → Deteksi dari notifikasi** (More → Detect from notifications) to try automatic tracking.
+4. To update, download the APK again from the same link and install it over the old version (your data stays safe in your account).
 
 ### iPhone
-Belum ada file instalasi untuk iPhone karena butuh akun Apple Developer (TestFlight). Sementara itu pakai versi web di Safari; ketuk **Bagikan → Add to Home Screen** supaya terasa seperti aplikasi.
+There is no iPhone install file yet because it requires an Apple Developer account (TestFlight). In the meantime, use the web version in Safari and tap **Share → Add to Home Screen** to get an app-like experience.
 
-### Melaporkan masalah
-Buka [Issues](https://github.com/Zee7X/Pocket-Flow/issues) dan sertakan: perangkat & versi OS, langkah yang dilakukan, dan screenshot. Untuk notifikasi yang tidak terbaca, sertakan screenshot notifikasinya (samarkan nama/nomor rekening).
+### Reporting issues
+Open an [Issue](https://github.com/Zee7X/Pocket-Flow/issues) and include your device and OS version, the steps you took, and screenshots. If a notification isn't being read, include a screenshot of the notification (blur names and account numbers).
 
 ---
 
-## 🆕 Next Level: pencatatan otomatis
+## 🆕 Next Level: automatic tracking
 
-- **Deteksi transaksi dari notifikasi** GoPay, OVO, DANA, ShopeePay, bank, dan SMS bank (Android), masuk ke halaman *Perlu Ditinjau*.
-- **Catat pintar**: ketik bebas, bicara, atau scan struk. Memakai Gemini API (free tier) lewat Supabase Edge Function, dengan pembaca lokal sebagai cadangan.
-- **Import** dari Money Manager, Money Lover, Wallet, dan file CSV/XLSX.
-- Multi-dompet, langganan & tagihan rutin, patungan, insight bulanan, peringatan budget, widget Android, dan mode offline.
+- **Transaction detection from notifications** for GoPay, OVO, DANA, ShopeePay, banks, and bank SMS (Android), sent to the *Perlu Ditinjau* (Needs Review) page.
+- **Smart entry**: type freely, speak, or scan a receipt. Uses the Gemini API (free tier) through a Supabase Edge Function, with a local parser as a fallback.
+- **Import** from Money Manager, Money Lover, Wallet, and CSV/XLSX files.
+- Multiple wallets, subscriptions & recurring bills, split bills, monthly insights, budget alerts, an Android widget, and offline mode.
 
-Panduan setup (migrasi database, aktivasi AI, izin Android, iPhone): [`docs/NEXT_LEVEL.md`](docs/NEXT_LEVEL.md).
+Setup guide (database migrations, enabling AI, Android permissions, iPhone): [`docs/NEXT_LEVEL.md`](docs/NEXT_LEVEL.md).
 
-| Dashboard | Perlu Ditinjau | Catat pintar |
+| Dashboard | Needs Review | Smart entry |
 |---|---|---|
 | <img src="docs/screenshots/after-dashboard.png" width="240"/> | <img src="docs/screenshots/after-inbox.png" width="240"/> | <img src="docs/screenshots/after-smart-result.png" width="240"/> |
 
 ---
 
-## 🎨 Desain Antarmuka (Modern Neo-Banking UX)
+## 🎨 User Interface Design (Modern Neo-Banking UX)
 
-PocketFlow dirancang dengan estetika **Clean Light Neo-Banking**:
-- **Palet Warna Segar**: Kanvas terang bersih (`#F4F6FA`), permukaan kartu putih murni (`#FFFFFF`), aksen *Royal Blue Gradient*, dan *Pastel Badges*.
-- **Floating Action Center Button (`+`)**: Tombol navigasi melayang di tengah bawah untuk aksi pencatatan cepat dari layar manapun.
-- **Tipografi Modern**: Memanfaatkan perpaduan font Google **Plus Jakarta Sans** (headline & angka) dan **DM Sans** (body text).
-- **Responsif Penuh**: Mendukung layar Mobile (Android & iOS), Tablet, hingga Desktop browser tanpa hambatan overflow.
+PocketFlow follows a **Clean Light Neo-Banking** look:
+- **Fresh Color Palette**: A clean light canvas (`#F4F6FA`), pure white card surfaces (`#FFFFFF`), *Royal Blue Gradient* accents, and *Pastel Badges*.
+- **Floating Action Center Button (`+`)**: A floating button at the bottom center for quick entry from any screen.
+- **Modern Typography**: Google Fonts **Plus Jakarta Sans** (headlines & numbers) and **DM Sans** (body text).
+- **Fully Responsive**: Works on mobile (Android & iOS), tablet, and desktop browsers without overflow issues.
 
 ---
 
-## 🚀 Memulai Proyek
+## 🚀 Getting Started
 
-### Prasyarat
-- [Flutter SDK](https://flutter.dev/docs/get-started/install) (versi 3.38 atau lebih baru)
-- Dart SDK (versi 3.10 atau lebih baru)
-- Browser Chrome (untuk menjalankan versi Web) atau Android Studio / Xcode (untuk menjalankan versi Mobile)
+### Prerequisites
+- [Flutter SDK](https://flutter.dev/docs/get-started/install) (version 3.38 or later)
+- Dart SDK (version 3.10 or later)
+- Chrome (to run the web version) or Android Studio / Xcode (to run the mobile version)
 
-### Instalasi & Menjalankan Aplikasi
+### Installation & Running the App
 
-1. **Clone repositori**:
+1. **Clone the repository**:
    ```bash
    git clone https://github.com/Zee7X/Pocket-Flow.git
-   cd pocket_flow
+   cd Pocket-Flow
    ```
 
-2. **Pasang dependensi**:
+2. **Install dependencies**:
    ```bash
    flutter pub get
    ```
 
-3. **Konfigurasi Lingkungan (Environment Variables)**:
-   Salin berkas template konfigurasi `.env.example` menjadi `.env`:
+3. **Configure environment variables**:
+   Copy the `.env.example` template to `.env`:
    ```bash
    cp .env.example .env
    ```
-   Buka berkas `.env` dan masukkan kredensial project Supabase Anda:
+   Open `.env` and add your Supabase project credentials:
    ```env
    SUPABASE_URL=https://your-project-ref.supabase.co
    SUPABASE_ANON_KEY=your-supabase-anon-key-here
    ```
 
-4. **Jalankan aplikasi (Mode Web)**:
+4. **Run the app (web)**:
    ```bash
    flutter run -d chrome --dart-define-from-file=.env
    ```
-   *atau jalankan pada web server lokal:*
+   *or run it on a local web server:*
    ```bash
    flutter run -d web-server --web-port=52624 --dart-define-from-file=.env
    ```
 
-5. **Build APK Android (Mode Rilis)**:
-   Untuk mengompilasi file APK yang siap dipasang di HP Android:
+5. **Build an Android APK (release)**:
+   To build an APK you can install on an Android phone:
    ```bash
    flutter build apk --release --dart-define-from-file=.env
    ```
-   *Hasil file APK akan berada di folder `build/app/outputs/flutter-apk/app-release.apk`.*
+   *The APK will be at `build/app/outputs/flutter-apk/app-release.apk`.*
 
-6. **Menjalankan Pengujian Otomatis (Automated Tests)**:
+6. **Run automated tests**:
    ```bash
    flutter test
    ```
 
 ---
 
-## 📱 Struktur Direktori Utama
+## 📱 Project Structure
 
 ```
 lib/
-├── app/                  # Inisialisasi tema (theme.dart) dan rute navigasi (router.dart)
-├── core/                 # Komponen umum, ekstensi mata uang (Rupiah), dan reusable cards
+├── app/                  # Theme setup (theme.dart) and navigation routes (router.dart)
+├── core/                 # Shared components, currency extensions (Rupiah), and reusable cards
 └── features/
-    ├── auth/             # Autentikasi akun & profil pengguna
-    ├── dashboard/        # Dashboard, Safe Spending, & ringkasan metrik
-    ├── salary_allocation/# Logika alokasi gaji otomatis & history
-    ├── transactions/     # Pencatatan transaksi pemasukan/pengeluaran
-    ├── debts_savings/    # Target tabungan, dana darurat, & pelacak utang
-    ├── categories_rules/ # Aturan alokasi, kategori, & template finansial
-    └── reports/          # Laporan keuangan, donut analytics, & arus kas
+    ├── auth/             # Account authentication & user profile
+    ├── dashboard/        # Dashboard, Safe Spending, & summary metrics
+    ├── salary_allocation/# Automatic salary allocation logic & history
+    ├── transactions/     # Income/expense transaction tracking
+    ├── debts_savings/    # Savings goals, emergency fund, & debt tracker
+    ├── categories_rules/ # Allocation rules, categories, & financial templates
+    └── reports/          # Financial reports, donut analytics, & cash flow
 ```
 
 ---
 
 <div align="center">
-  <p>Dibuat dengan ❤️ untuk membantu semua orang mengelola keuangan secara lebih cerdas, tenang, dan terencana.</p>
+  <p>Made with ❤️ to help everyone manage their money in a smarter, calmer, and more planned way.</p>
   <p><b>PocketFlow &copy; 2026</b></p>
 </div>
